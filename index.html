@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZIBLOOP Automation</title>
+<meta name="description" content="ZIBLOOP Automation schedules the ZIBLOOP channel's own short animated films.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a></nav>
+<h1><span>ZIBLOOP</span> Automation</h1>
+<p class="muted">A private publishing tool for the ZIBLOOP short-film channel.</p>
+
+<div class="card">
+<p>ZIBLOOP makes short animated mystery films. ZIBLOOP Automation is a small personal tool that
+moves each finished film from the creator's computer to a dedicated folder in the creator's own
+Google Drive. It then schedules the film on the ZIBLOOP accounts through the Buffer scheduling
+service, twice a day.</p>
+</div>
+
+<h2>How it works</h2>
+<ol>
+<li>When a film is finished, the tool uploads one video file and a short text file (title and
+description) to a folder named <code>ZIBLOOP</code> in the creator's Google Drive.</li>
+<li>A scheduled job reads that folder, sends the video to Buffer and schedules it on the
+ZIBLOOP YouTube, Instagram and TikTok accounts.</li>
+<li>The job records which films were scheduled, so that no film is posted twice.</li>
+</ol>
+
+<h2>Who uses it</h2>
+<p>Only the owner of the ZIBLOOP channel uses this tool, with their own Google account. It is
+not offered to the public, and it does not access anyone else's data.</p>
+
+<h2>Google Drive access</h2>
+<p>The tool asks for the narrowest Google Drive permission, <code>drive.file</code>. With it, the
+tool can see only the files it created itself, never the rest of the Drive. Details are in the
+<a href="privacy.html">Privacy Policy</a>.</p>
+
+<footer>ZIBLOOP Automation &middot; <a href="privacy.html">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
